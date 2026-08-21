@@ -30,6 +30,16 @@ struct TimeWidgetApp: App {
 }
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
+    func applicationWillFinishLaunching(_ notification: Notification) {
+        let currentProcess = ProcessInfo.processInfo.processIdentifier
+        let existing = NSWorkspace.shared.runningApplications.first {
+            $0.bundleIdentifier == Bundle.main.bundleIdentifier && $0.processIdentifier != currentProcess
+        }
+
+        guard existing != nil else { return }
+        NSApp.terminate(nil)
+    }
+
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.accessory)
         if let window = NSApplication.shared.windows.first {
