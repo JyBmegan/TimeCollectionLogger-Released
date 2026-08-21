@@ -32,6 +32,18 @@ tracking account, no Notion secret on mobile devices, and no public server.
 | **iPhone / iPad** | Manual timer, past-time entry, Shortcuts automations, timeline and statistics | Writes UUID records to the shared `TimeLogger` iCloud Drive folder. |
 | **Apple Watch** | Quick start/stop and quick-add controls | Sends actions to the paired iPhone, then follows the iPhone route. |
 
+## Product Tour
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-record.png" alt="iPhone manual record screen" width="76%"><br><sub>Timer and past-time entry</sub></td>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-settings.png" alt="iPhone privacy and sync settings" width="76%"><br><sub>Privacy and iCloud Drive sync</sub></td>
+  </tr>
+</table>
+
+The public source edition intentionally uses empty-state screenshots only. Keep
+your own activity timeline, category totals, and project names private.
+
 ## The Two Sync Paths
 
 Code and personal data deliberately use different paths. This is what lets two
