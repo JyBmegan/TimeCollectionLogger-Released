@@ -38,17 +38,35 @@ tracking account, no Notion secret on mobile devices, and no public server.
 
 <table>
   <tr>
+    <td width="50%" align="center"><strong>Statistics</strong></td>
+    <td width="50%" align="center"><strong>Timeline</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-statistics.png" alt="iPhone statistics dashboard" width="100%"></td>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-two-day-timeline.png" alt="iPhone two-day timeline" width="100%"></td>
+  </tr>
+  <tr>
     <td width="50%" align="center"><strong>Record</strong></td>
     <td width="50%" align="center"><strong>Privacy and sync</strong></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="docs/images/demo/iphone-record.png" alt="iPhone manual record screen" width="76%"></td>
-    <td width="50%" align="center"><img src="docs/images/demo/iphone-settings.png" alt="iPhone privacy and sync settings" width="76%"></td>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-record.png" alt="iPhone manual record screen" width="100%"></td>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-settings.png" alt="iPhone privacy and sync settings" width="100%"></td>
   </tr>
 </table>
 
-The public source edition intentionally uses empty-state screenshots only. Keep
-your own activity timeline, category totals, and project names private.
+### iPad
+
+<table>
+  <tr>
+    <td width="50%" align="center"><strong>Week timeline</strong></td>
+    <td width="50%" align="center"><strong>Visual summary</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/demo/ipad-week.png" alt="iPad week timeline" width="100%"></td>
+    <td width="50%" align="center"><img src="docs/images/demo/ipad-statistics.png" alt="iPad statistics dashboard" width="100%"></td>
+  </tr>
+</table>
 
 ## The Two Sync Paths
 
