@@ -1,0 +1,974 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D8C03D84FC0E9EA82DE0147 /* TrackingGroupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4EB017DAB5BBAC945E93F99 /* TrackingGroupView.swift */; };
+		11F29D0380D0D846DDC4FCDD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E2259E8CFA6E8CD10A45E6C /* Assets.xcassets */; };
+		14FF79A6F5B51F81A7C64208 /* WatchHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DF47E9C7DA13F77469E25E9 /* WatchHomeView.swift */; };
+		1580CF2B43FC11E455EC03EE /* TimelinePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CBFB1202072E11889E4792 /* TimelinePalette.swift */; };
+		165BF2594837B821BEA964F9 /* ShortcutAutomationIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14ACC79E22626154037BA24 /* ShortcutAutomationIntents.swift */; };
+		18193141684BAA1DFAA0FDC4 /* ICloudDriveBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C4E3362E0DEAE5B6B8575E /* ICloudDriveBridge.swift */; };
+		220DDD4A45FCC8E677DF1BED /* MobileBridgeSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C001877E5A7C441D86186B /* MobileBridgeSync.swift */; };
+		2239FA8B0E264736F4B35FBF /* MobileBridgeSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C001877E5A7C441D86186B /* MobileBridgeSync.swift */; };
+		22DA4E57CBEB1EB149D2B00B /* ShortcutTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B4969CE47BA5F118E08158 /* ShortcutTimerStore.swift */; };
+		258F772D3A48A21E885B850F /* SharedTimelineCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BADB09F8856F2B561588EC /* SharedTimelineCache.swift */; };
+		27D7FEDCA70D9637FDEC187E /* TimeCollectionWatchWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2D782681C5956AF4452760 /* TimeCollectionWatchWidget.swift */; };
+		2DE0C135C0BC7079AE6A29C7 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E2D277554CACA871D51379 /* AppConfiguration.swift */; };
+		33916763E68FC50E640960E1 /* ShortcutTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B4969CE47BA5F118E08158 /* ShortcutTimerStore.swift */; };
+		34242EDBDB99D09315A9A077 /* TimelineMergerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8465BC1C1179B7B047C7529B /* TimelineMergerTests.swift */; };
+		3A587C111F9800355B5E054B /* SharedTimelineCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BADB09F8856F2B561588EC /* SharedTimelineCache.swift */; };
+		3A5D21434FCD948BBA997AD2 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5A93C1ACE5DC365C156D82 /* Models.swift */; };
+		3BF5187A6E17190B3F70BD34 /* SharedTimelineCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BADB09F8856F2B561588EC /* SharedTimelineCache.swift */; };
+		3C441B441FD67349FA63D565 /* TimeCollectionMacBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC30F69FD82B34F217EC6274 /* TimeCollectionMacBridgeApp.swift */; };
+		41BA9BC1F4E4D7E09AA5BFAA /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E2D277554CACA871D51379 /* AppConfiguration.swift */; };
+		42DB7B2EA67AF1696EB20CA9 /* TimelinePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CBFB1202072E11889E4792 /* TimelinePalette.swift */; };
+		44168B3369DC8053761CA99B /* ICloudDriveBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C4E3362E0DEAE5B6B8575E /* ICloudDriveBridge.swift */; };
+		4884B346BDAD72183A079474 /* TimelineLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0838BBFF1F88A06AF1435D7 /* TimelineLayout.swift */; };
+		506E03E42767F8EB38A62935 /* TimelineLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0838BBFF1F88A06AF1435D7 /* TimelineLayout.swift */; };
+		5136AB7CD43DB0CF40AC022C /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E2D277554CACA871D51379 /* AppConfiguration.swift */; };
+		5B106D2630389002859F16B4 /* TimeCollectionMobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334D1D77A618043DEA81824E /* TimeCollectionMobileApp.swift */; };
+		60ADBF3C899EDED25501670F /* TimelinePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CBFB1202072E11889E4792 /* TimelinePalette.swift */; };
+		67DCFF05644D4CC143A275B4 /* TimeCollectionWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6FFDD9E43BC4BD5F85860AC /* TimeCollectionWatchApp.swift */; };
+		69C402D3D23C3D7B21BDC235 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5A93C1ACE5DC365C156D82 /* Models.swift */; };
+		6D7E526F655667D2BF936404 /* CloudKitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEDB78254F58958CB9AE7986 /* CloudKitStore.swift */; };
+		6F7CD8165EE299F0D65A1C60 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E2D277554CACA871D51379 /* AppConfiguration.swift */; };
+		71415CBF1C9D8CA732684DD6 /* TimelineEntryEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 823D03466E880846D500524C /* TimelineEntryEditor.swift */; };
+		75F5969CB9AEF15FCC29EC2E /* CloudKitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEDB78254F58958CB9AE7986 /* CloudKitStore.swift */; };
+		79C55CBDCBCC956F55029DEB /* QuietReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C5F8B8D60F0AAD5E7AB5039 /* QuietReminderScheduler.swift */; };
+		7C76013D3DD8058821E68D46 /* TimelineLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0838BBFF1F88A06AF1435D7 /* TimelineLayout.swift */; };
+		7D349601CA1F5837776EB55D /* WatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C3862FDE20C49F09A0CE56 /* WatchSessionManager.swift */; };
+		818019C180823F7DCA122E0B /* TimelinePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CBFB1202072E11889E4792 /* TimelinePalette.swift */; };
+		8696AAFA1FA5560D9C457AF9 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E2D277554CACA871D51379 /* AppConfiguration.swift */; };
+		8BCE7AA3DA71983B2BAB47B5 /* TimelinePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CBFB1202072E11889E4792 /* TimelinePalette.swift */; };
+		8FB281EE181EA5043D979F65 /* MacBridgeCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118D14A6ECDACB0C73C08A4E /* MacBridgeCoordinator.swift */; };
+		8FDBDEA51293BD7D46A227E8 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5A93C1ACE5DC365C156D82 /* Models.swift */; };
+		997BB6C6434E9857391A5979 /* CloudKitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEDB78254F58958CB9AE7986 /* CloudKitStore.swift */; };
+		9BDD725CBF6C1467CF688914 /* TimeCollectionWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B2284BAACA02F48F5A9FF46 /* TimeCollectionWidgets.swift */; };
+		A4578E9C235B5627E6ADE8FB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5A93C1ACE5DC365C156D82 /* Models.swift */; };
+		AD1713546C47964FE1A1003C /* MobileBridgeSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C001877E5A7C441D86186B /* MobileBridgeSync.swift */; };
+		B20DFC9CE685B0753025B27D /* SharedTimelineCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BADB09F8856F2B561588EC /* SharedTimelineCache.swift */; };
+		B41484ABE05863E25585A585 /* RecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11D166978AD6D073A0E765AD /* RecorderView.swift */; };
+		C78C5562854C3ACCD693F53F /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AC9DE3BFB81364C25643DAA /* StatisticsView.swift */; };
+		C86E447D1A87B6E091617914 /* TimelineViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AE6E5F1A3FA2AF79689C28D /* TimelineViews.swift */; };
+		CB22213BBBE76F5D7691C940 /* CloudKitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEDB78254F58958CB9AE7986 /* CloudKitStore.swift */; };
+		CB8EE10DC62B558243EC2124 /* TimeCollectionWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = DFEA10226EF9E58130D6563B /* TimeCollectionWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CF3F8F937B09456B31819C4F /* TimelineLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0838BBFF1F88A06AF1435D7 /* TimelineLayout.swift */; };
+		D4A82055ED7A38CF8E40DF21 /* SharedTimelineCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BADB09F8856F2B561588EC /* SharedTimelineCache.swift */; };
+		DAF04C639D8BCCB223B70719 /* TimeCollectionWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8AEA4984B724F2D5E6649615 /* TimeCollectionWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DF6DF8D7ECD1B2EAC6CF9806 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16D2F4659061C22AA9186045 /* WatchConnectivityManager.swift */; };
+		E3D23149966EA20634C71929 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5A93C1ACE5DC365C156D82 /* Models.swift */; };
+		EC23998352EA112A8564E27E /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E2D277554CACA871D51379 /* AppConfiguration.swift */; };
+		EFB676F9525C35B81E0D064A /* ShortcutTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B4969CE47BA5F118E08158 /* ShortcutTimerStore.swift */; };
+		F101E752533870380BDE5E07 /* ShortcutTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B4969CE47BA5F118E08158 /* ShortcutTimerStore.swift */; };
+		F588EABEF7B4E488C10F543D /* ScreenTimeMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB136422F5C4C2FBF14F077F /* ScreenTimeMonitor.swift */; };
+		F77DAC1CF59B183110BD264F /* ICloudDriveBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C4E3362E0DEAE5B6B8575E /* ICloudDriveBridge.swift */; };
+		F9E53ED462D3BC4C7669AE7B /* MobileBridgeSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C001877E5A7C441D86186B /* MobileBridgeSync.swift */; };
+		FA271FB640A85D9C388BAF1A /* ICloudDriveBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C4E3362E0DEAE5B6B8575E /* ICloudDriveBridge.swift */; };
+		FA976CFED76E1BF6C7DA37D0 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73FF3AEF6A38BBE6CF574063 /* RootView.swift */; };
+		FD7C7426E6B8A763E3995ACF /* TimelinePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CBFB1202072E11889E4792 /* TimelinePalette.swift */; };
+		FF6FD4D38E1A8840D78DD3E0 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A5A93C1ACE5DC365C156D82 /* Models.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3C4A606179331722399A63EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1CBE02C83431F53C849D0FF7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 30AF84CC30C3114E849CD6C6;
+			remoteInfo = TimeCollectioniOS;
+		};
+		52560A64BAC3349E0CF7ECA3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1CBE02C83431F53C849D0FF7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 45A9AC767BC0FBE4904E2716;
+			remoteInfo = TimeCollectionWatch;
+		};
+		BF03EB8070A0CFB2EE0350AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1CBE02C83431F53C849D0FF7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0A0C40C46333A7FEFD101CFE;
+			remoteInfo = TimeCollectionWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		08E3A75D05BF80EAB5510F8E /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				CB8EE10DC62B558243EC2124 /* TimeCollectionWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F94610A5FFCE3CB81CBE833C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DAF04C639D8BCCB223B70719 /* TimeCollectionWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03B4969CE47BA5F118E08158 /* ShortcutTimerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutTimerStore.swift; sourceTree = "<group>"; };
+		0DF47E9C7DA13F77469E25E9 /* WatchHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHomeView.swift; sourceTree = "<group>"; };
+		118D14A6ECDACB0C73C08A4E /* MacBridgeCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacBridgeCoordinator.swift; sourceTree = "<group>"; };
+		11D166978AD6D073A0E765AD /* RecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderView.swift; sourceTree = "<group>"; };
+		16D2F4659061C22AA9186045 /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
+		2A24E41937BFC630A55ED7BF /* TimeCollectionMacBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimeCollectionMacBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2AC9DE3BFB81364C25643DAA /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		2C5F8B8D60F0AAD5E7AB5039 /* QuietReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuietReminderScheduler.swift; sourceTree = "<group>"; };
+		334D1D77A618043DEA81824E /* TimeCollectionMobileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeCollectionMobileApp.swift; sourceTree = "<group>"; };
+		46C4E3362E0DEAE5B6B8575E /* ICloudDriveBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICloudDriveBridge.swift; sourceTree = "<group>"; };
+		4787F95A1400A7D1FC594959 /* TimeCollectioniOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TimeCollectioniOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A5A93C1ACE5DC365C156D82 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		4B2284BAACA02F48F5A9FF46 /* TimeCollectionWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeCollectionWidgets.swift; sourceTree = "<group>"; };
+		6AE6E5F1A3FA2AF79689C28D /* TimelineViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineViews.swift; sourceTree = "<group>"; };
+		6E2259E8CFA6E8CD10A45E6C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		71E2D277554CACA871D51379 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		73FF3AEF6A38BBE6CF574063 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		823D03466E880846D500524C /* TimelineEntryEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineEntryEditor.swift; sourceTree = "<group>"; };
+		8465BC1C1179B7B047C7529B /* TimelineMergerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineMergerTests.swift; sourceTree = "<group>"; };
+		8AEA4984B724F2D5E6649615 /* TimeCollectionWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = TimeCollectionWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FA42BB84BD10535B97C2BD6 /* SharedCoreTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SharedCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E100A9A795AA443A735F629 /* TimeCollectionWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TimeCollectionWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0C3862FDE20C49F09A0CE56 /* WatchSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionManager.swift; sourceTree = "<group>"; };
+		A14ACC79E22626154037BA24 /* ShortcutAutomationIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutAutomationIntents.swift; sourceTree = "<group>"; };
+		A6FFDD9E43BC4BD5F85860AC /* TimeCollectionWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeCollectionWatchApp.swift; sourceTree = "<group>"; };
+		AB136422F5C4C2FBF14F077F /* ScreenTimeMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeMonitor.swift; sourceTree = "<group>"; };
+		B8BADB09F8856F2B561588EC /* SharedTimelineCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedTimelineCache.swift; sourceTree = "<group>"; };
+		BC30F69FD82B34F217EC6274 /* TimeCollectionMacBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeCollectionMacBridgeApp.swift; sourceTree = "<group>"; };
+		C1C001877E5A7C441D86186B /* MobileBridgeSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileBridgeSync.swift; sourceTree = "<group>"; };
+		D4EB017DAB5BBAC945E93F99 /* TrackingGroupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingGroupView.swift; sourceTree = "<group>"; };
+		DFEA10226EF9E58130D6563B /* TimeCollectionWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimeCollectionWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0CBFB1202072E11889E4792 /* TimelinePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelinePalette.swift; sourceTree = "<group>"; };
+		EA2D782681C5956AF4452760 /* TimeCollectionWatchWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeCollectionWatchWidget.swift; sourceTree = "<group>"; };
+		F0838BBFF1F88A06AF1435D7 /* TimelineLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineLayout.swift; sourceTree = "<group>"; };
+		FEDB78254F58958CB9AE7986 /* CloudKitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		23516FB84C12761CD91248E4 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				A6FFDD9E43BC4BD5F85860AC /* TimeCollectionWatchApp.swift */,
+				0DF47E9C7DA13F77469E25E9 /* WatchHomeView.swift */,
+				A0C3862FDE20C49F09A0CE56 /* WatchSessionManager.swift */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		3CEC5E82B08D47B51FBBEA18 = {
+			isa = PBXGroup;
+			children = (
+				6E2259E8CFA6E8CD10A45E6C /* Assets.xcassets */,
+				E4FD377FEF392000CAD019F8 /* iOSApp */,
+				E9BB29C727A49081925E31E5 /* MacBridge */,
+				4E990FCE53F298F983063B43 /* SharedCore */,
+				54B9FE232D05BE1CB4C9FA0A /* Swift */,
+				23516FB84C12761CD91248E4 /* WatchApp */,
+				D5EE5CA9481D1E3023043DBC /* WatchWidgets */,
+				DC1710EDC50D5EC89F56BF4B /* Widgets */,
+				AF7F1C08094928A9E54AEDE7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4E990FCE53F298F983063B43 /* SharedCore */ = {
+			isa = PBXGroup;
+			children = (
+				71E2D277554CACA871D51379 /* AppConfiguration.swift */,
+				FEDB78254F58958CB9AE7986 /* CloudKitStore.swift */,
+				46C4E3362E0DEAE5B6B8575E /* ICloudDriveBridge.swift */,
+				C1C001877E5A7C441D86186B /* MobileBridgeSync.swift */,
+				4A5A93C1ACE5DC365C156D82 /* Models.swift */,
+				B8BADB09F8856F2B561588EC /* SharedTimelineCache.swift */,
+				03B4969CE47BA5F118E08158 /* ShortcutTimerStore.swift */,
+				F0838BBFF1F88A06AF1435D7 /* TimelineLayout.swift */,
+				E0CBFB1202072E11889E4792 /* TimelinePalette.swift */,
+			);
+			path = SharedCore;
+			sourceTree = "<group>";
+		};
+		54B9FE232D05BE1CB4C9FA0A /* Swift */ = {
+			isa = PBXGroup;
+			children = (
+				8465BC1C1179B7B047C7529B /* TimelineMergerTests.swift */,
+			);
+			name = Swift;
+			path = Tests/Swift;
+			sourceTree = "<group>";
+		};
+		AF7F1C08094928A9E54AEDE7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8FA42BB84BD10535B97C2BD6 /* SharedCoreTests.xctest */,
+				4787F95A1400A7D1FC594959 /* TimeCollectioniOS.app */,
+				2A24E41937BFC630A55ED7BF /* TimeCollectionMacBridge.app */,
+				DFEA10226EF9E58130D6563B /* TimeCollectionWatch.app */,
+				9E100A9A795AA443A735F629 /* TimeCollectionWatchWidgets.appex */,
+				8AEA4984B724F2D5E6649615 /* TimeCollectionWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D5EE5CA9481D1E3023043DBC /* WatchWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				EA2D782681C5956AF4452760 /* TimeCollectionWatchWidget.swift */,
+			);
+			path = WatchWidgets;
+			sourceTree = "<group>";
+		};
+		DC1710EDC50D5EC89F56BF4B /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				4B2284BAACA02F48F5A9FF46 /* TimeCollectionWidgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		E4FD377FEF392000CAD019F8 /* iOSApp */ = {
+			isa = PBXGroup;
+			children = (
+				2C5F8B8D60F0AAD5E7AB5039 /* QuietReminderScheduler.swift */,
+				11D166978AD6D073A0E765AD /* RecorderView.swift */,
+				73FF3AEF6A38BBE6CF574063 /* RootView.swift */,
+				AB136422F5C4C2FBF14F077F /* ScreenTimeMonitor.swift */,
+				A14ACC79E22626154037BA24 /* ShortcutAutomationIntents.swift */,
+				2AC9DE3BFB81364C25643DAA /* StatisticsView.swift */,
+				334D1D77A618043DEA81824E /* TimeCollectionMobileApp.swift */,
+				823D03466E880846D500524C /* TimelineEntryEditor.swift */,
+				6AE6E5F1A3FA2AF79689C28D /* TimelineViews.swift */,
+				D4EB017DAB5BBAC945E93F99 /* TrackingGroupView.swift */,
+				16D2F4659061C22AA9186045 /* WatchConnectivityManager.swift */,
+			);
+			path = iOSApp;
+			sourceTree = "<group>";
+		};
+		E9BB29C727A49081925E31E5 /* MacBridge */ = {
+			isa = PBXGroup;
+			children = (
+				118D14A6ECDACB0C73C08A4E /* MacBridgeCoordinator.swift */,
+				BC30F69FD82B34F217EC6274 /* TimeCollectionMacBridgeApp.swift */,
+			);
+			path = MacBridge;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A0C40C46333A7FEFD101CFE /* TimeCollectionWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8ECAE017424A6AD8CDA9AFD4 /* Build configuration list for PBXNativeTarget "TimeCollectionWidgets" */;
+			buildPhases = (
+				7E6D88BEE65CAECD1E4A2019 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeCollectionWidgets;
+			packageProductDependencies = (
+			);
+			productName = TimeCollectionWidgets;
+			productReference = 8AEA4984B724F2D5E6649615 /* TimeCollectionWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		30AF84CC30C3114E849CD6C6 /* TimeCollectioniOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F960E06DDB74380F9511753C /* Build configuration list for PBXNativeTarget "TimeCollectioniOS" */;
+			buildPhases = (
+				2E3651A6AAC653EF25327C2F /* Sources */,
+				8C308E0B5A6F62213657612C /* Resources */,
+				F94610A5FFCE3CB81CBE833C /* Embed Foundation Extensions */,
+				08E3A75D05BF80EAB5510F8E /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BFA46E28003DDFB9BE87B8C2 /* PBXTargetDependency */,
+				6953031A38F261D05904C15F /* PBXTargetDependency */,
+			);
+			name = TimeCollectioniOS;
+			packageProductDependencies = (
+			);
+			productName = TimeCollectioniOS;
+			productReference = 4787F95A1400A7D1FC594959 /* TimeCollectioniOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		45A9AC767BC0FBE4904E2716 /* TimeCollectionWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EBAD481CF038EBC56293CDF2 /* Build configuration list for PBXNativeTarget "TimeCollectionWatch" */;
+			buildPhases = (
+				9FFE970AB47F5D1956A205E9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeCollectionWatch;
+			packageProductDependencies = (
+			);
+			productName = TimeCollectionWatch;
+			productReference = DFEA10226EF9E58130D6563B /* TimeCollectionWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9880F63876B0E5D0BAD9B42C /* TimeCollectionMacBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DF8B40C93920482E52C8068 /* Build configuration list for PBXNativeTarget "TimeCollectionMacBridge" */;
+			buildPhases = (
+				47CB5E87DA9C1A24E6E81EA2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeCollectionMacBridge;
+			packageProductDependencies = (
+			);
+			productName = TimeCollectionMacBridge;
+			productReference = 2A24E41937BFC630A55ED7BF /* TimeCollectionMacBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9F3EE76ADD04696DF4DB9643 /* SharedCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A798C7B7C156F273D5F2BCFC /* Build configuration list for PBXNativeTarget "SharedCoreTests" */;
+			buildPhases = (
+				B35FA11A169F3DF191151C26 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				69C7740619EA80EC805B9871 /* PBXTargetDependency */,
+			);
+			name = SharedCoreTests;
+			packageProductDependencies = (
+			);
+			productName = SharedCoreTests;
+			productReference = 8FA42BB84BD10535B97C2BD6 /* SharedCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D7A310AD3FA5E6A89E9E92C8 /* TimeCollectionWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C142CD8F36DE0E6E0EBAD56C /* Build configuration list for PBXNativeTarget "TimeCollectionWatchWidgets" */;
+			buildPhases = (
+				405D91B847F7C356D55B442B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeCollectionWatchWidgets;
+			packageProductDependencies = (
+			);
+			productName = TimeCollectionWatchWidgets;
+			productReference = 9E100A9A795AA443A735F629 /* TimeCollectionWatchWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1CBE02C83431F53C849D0FF7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0A0C40C46333A7FEFD101CFE = {
+						DevelopmentTeam = 2M28LL73MD;
+						ProvisioningStyle = Automatic;
+					};
+					30AF84CC30C3114E849CD6C6 = {
+						DevelopmentTeam = 2M28LL73MD;
+						ProvisioningStyle = Automatic;
+					};
+					45A9AC767BC0FBE4904E2716 = {
+						DevelopmentTeam = 2M28LL73MD;
+						ProvisioningStyle = Automatic;
+					};
+					9880F63876B0E5D0BAD9B42C = {
+						DevelopmentTeam = 2M28LL73MD;
+						ProvisioningStyle = Automatic;
+					};
+					9F3EE76ADD04696DF4DB9643 = {
+						DevelopmentTeam = 2M28LL73MD;
+						ProvisioningStyle = Automatic;
+					};
+					D7A310AD3FA5E6A89E9E92C8 = {
+						DevelopmentTeam = 2M28LL73MD;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EF19FA30D0D762411BCAF7B9 /* Build configuration list for PBXProject "TimeCollectionMobile" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3CEC5E82B08D47B51FBBEA18;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AF7F1C08094928A9E54AEDE7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				30AF84CC30C3114E849CD6C6 /* TimeCollectioniOS */,
+				0A0C40C46333A7FEFD101CFE /* TimeCollectionWidgets */,
+				45A9AC767BC0FBE4904E2716 /* TimeCollectionWatch */,
+				D7A310AD3FA5E6A89E9E92C8 /* TimeCollectionWatchWidgets */,
+				9880F63876B0E5D0BAD9B42C /* TimeCollectionMacBridge */,
+				9F3EE76ADD04696DF4DB9643 /* SharedCoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8C308E0B5A6F62213657612C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				11F29D0380D0D846DDC4FCDD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2E3651A6AAC653EF25327C2F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2DE0C135C0BC7079AE6A29C7 /* AppConfiguration.swift in Sources */,
+				CB22213BBBE76F5D7691C940 /* CloudKitStore.swift in Sources */,
+				F77DAC1CF59B183110BD264F /* ICloudDriveBridge.swift in Sources */,
+				2239FA8B0E264736F4B35FBF /* MobileBridgeSync.swift in Sources */,
+				E3D23149966EA20634C71929 /* Models.swift in Sources */,
+				79C55CBDCBCC956F55029DEB /* QuietReminderScheduler.swift in Sources */,
+				B41484ABE05863E25585A585 /* RecorderView.swift in Sources */,
+				FA976CFED76E1BF6C7DA37D0 /* RootView.swift in Sources */,
+				F588EABEF7B4E488C10F543D /* ScreenTimeMonitor.swift in Sources */,
+				D4A82055ED7A38CF8E40DF21 /* SharedTimelineCache.swift in Sources */,
+				165BF2594837B821BEA964F9 /* ShortcutAutomationIntents.swift in Sources */,
+				F101E752533870380BDE5E07 /* ShortcutTimerStore.swift in Sources */,
+				C78C5562854C3ACCD693F53F /* StatisticsView.swift in Sources */,
+				5B106D2630389002859F16B4 /* TimeCollectionMobileApp.swift in Sources */,
+				71415CBF1C9D8CA732684DD6 /* TimelineEntryEditor.swift in Sources */,
+				7C76013D3DD8058821E68D46 /* TimelineLayout.swift in Sources */,
+				FD7C7426E6B8A763E3995ACF /* TimelinePalette.swift in Sources */,
+				C86E447D1A87B6E091617914 /* TimelineViews.swift in Sources */,
+				0D8C03D84FC0E9EA82DE0147 /* TrackingGroupView.swift in Sources */,
+				DF6DF8D7ECD1B2EAC6CF9806 /* WatchConnectivityManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		405D91B847F7C356D55B442B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8696AAFA1FA5560D9C457AF9 /* AppConfiguration.swift in Sources */,
+				3A5D21434FCD948BBA997AD2 /* Models.swift in Sources */,
+				258F772D3A48A21E885B850F /* SharedTimelineCache.swift in Sources */,
+				27D7FEDCA70D9637FDEC187E /* TimeCollectionWatchWidget.swift in Sources */,
+				60ADBF3C899EDED25501670F /* TimelinePalette.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		47CB5E87DA9C1A24E6E81EA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41BA9BC1F4E4D7E09AA5BFAA /* AppConfiguration.swift in Sources */,
+				997BB6C6434E9857391A5979 /* CloudKitStore.swift in Sources */,
+				44168B3369DC8053761CA99B /* ICloudDriveBridge.swift in Sources */,
+				8FB281EE181EA5043D979F65 /* MacBridgeCoordinator.swift in Sources */,
+				F9E53ED462D3BC4C7669AE7B /* MobileBridgeSync.swift in Sources */,
+				FF6FD4D38E1A8840D78DD3E0 /* Models.swift in Sources */,
+				3A587C111F9800355B5E054B /* SharedTimelineCache.swift in Sources */,
+				22DA4E57CBEB1EB149D2B00B /* ShortcutTimerStore.swift in Sources */,
+				3C441B441FD67349FA63D565 /* TimeCollectionMacBridgeApp.swift in Sources */,
+				506E03E42767F8EB38A62935 /* TimelineLayout.swift in Sources */,
+				8BCE7AA3DA71983B2BAB47B5 /* TimelinePalette.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E6D88BEE65CAECD1E4A2019 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC23998352EA112A8564E27E /* AppConfiguration.swift in Sources */,
+				6D7E526F655667D2BF936404 /* CloudKitStore.swift in Sources */,
+				FA271FB640A85D9C388BAF1A /* ICloudDriveBridge.swift in Sources */,
+				220DDD4A45FCC8E677DF1BED /* MobileBridgeSync.swift in Sources */,
+				69C402D3D23C3D7B21BDC235 /* Models.swift in Sources */,
+				B20DFC9CE685B0753025B27D /* SharedTimelineCache.swift in Sources */,
+				33916763E68FC50E640960E1 /* ShortcutTimerStore.swift in Sources */,
+				9BDD725CBF6C1467CF688914 /* TimeCollectionWidgets.swift in Sources */,
+				CF3F8F937B09456B31819C4F /* TimelineLayout.swift in Sources */,
+				42DB7B2EA67AF1696EB20CA9 /* TimelinePalette.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9FFE970AB47F5D1956A205E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F7CD8165EE299F0D65A1C60 /* AppConfiguration.swift in Sources */,
+				8FDBDEA51293BD7D46A227E8 /* Models.swift in Sources */,
+				67DCFF05644D4CC143A275B4 /* TimeCollectionWatchApp.swift in Sources */,
+				1580CF2B43FC11E455EC03EE /* TimelinePalette.swift in Sources */,
+				14FF79A6F5B51F81A7C64208 /* WatchHomeView.swift in Sources */,
+				7D349601CA1F5837776EB55D /* WatchSessionManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B35FA11A169F3DF191151C26 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5136AB7CD43DB0CF40AC022C /* AppConfiguration.swift in Sources */,
+				75F5969CB9AEF15FCC29EC2E /* CloudKitStore.swift in Sources */,
+				18193141684BAA1DFAA0FDC4 /* ICloudDriveBridge.swift in Sources */,
+				AD1713546C47964FE1A1003C /* MobileBridgeSync.swift in Sources */,
+				A4578E9C235B5627E6ADE8FB /* Models.swift in Sources */,
+				3BF5187A6E17190B3F70BD34 /* SharedTimelineCache.swift in Sources */,
+				EFB676F9525C35B81E0D064A /* ShortcutTimerStore.swift in Sources */,
+				4884B346BDAD72183A079474 /* TimelineLayout.swift in Sources */,
+				34242EDBDB99D09315A9A077 /* TimelineMergerTests.swift in Sources */,
+				818019C180823F7DCA122E0B /* TimelinePalette.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6953031A38F261D05904C15F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 45A9AC767BC0FBE4904E2716 /* TimeCollectionWatch */;
+			targetProxy = 52560A64BAC3349E0CF7ECA3 /* PBXContainerItemProxy */;
+		};
+		69C7740619EA80EC805B9871 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 30AF84CC30C3114E849CD6C6 /* TimeCollectioniOS */;
+			targetProxy = 3C4A606179331722399A63EA /* PBXContainerItemProxy */;
+		};
+		BFA46E28003DDFB9BE87B8C2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0A0C40C46333A7FEFD101CFE /* TimeCollectionWidgets */;
+			targetProxy = BF03EB8070A0CFB2EE0350AA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D0EFC4DFB6FEE32A54838B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Watch.entitlements;
+				INFOPLIST_FILE = "Config/WatchWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.watchapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		20E00B21ED172BCA79386E10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 2M28LL73MD;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TimeCollectioniOS.app/TimeCollectioniOS";
+			};
+			name = Release;
+		};
+		257904A220C7A2092B69901B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/TimeCollection.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/iOS-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3D12D4C9EA303741EAD84117 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Watch.entitlements;
+				INFOPLIST_FILE = "Config/WatchApp-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		80C0F944DD2EBEEF489A6EE2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2M28LL73MD;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		84198932547EAAC57E7CE9CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Watch.entitlements;
+				INFOPLIST_FILE = "Config/WatchWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.watchapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		8DF8352E75579A6910CB1577 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A32F3D8059688CCC11DD858B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/MacBridge.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Config/MacBridge-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.bridge;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C40C8E084FC56539919B5B58 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 2M28LL73MD;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TimeCollectioniOS.app/TimeCollectioniOS";
+			};
+			name = Debug;
+		};
+		DFBCEEBC4A9714604F30E45C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/TimeCollection.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/iOS-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E40F68316683719B1961461C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Watch.entitlements;
+				INFOPLIST_FILE = "Config/WatchApp-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		E996FFA8F3A8B3283764FAA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2M28LL73MD;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		ED210DF711E416EB19CE7AD7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/MacBridge.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Config/MacBridge-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.bridge;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		F0A10BB6B45111CAA73F46E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.timecollectionlogger.mobile.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8DF8B40C93920482E52C8068 /* Build configuration list for PBXNativeTarget "TimeCollectionMacBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A32F3D8059688CCC11DD858B /* Debug */,
+				ED210DF711E416EB19CE7AD7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8ECAE017424A6AD8CDA9AFD4 /* Build configuration list for PBXNativeTarget "TimeCollectionWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DF8352E75579A6910CB1577 /* Debug */,
+				F0A10BB6B45111CAA73F46E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A798C7B7C156F273D5F2BCFC /* Build configuration list for PBXNativeTarget "SharedCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C40C8E084FC56539919B5B58 /* Debug */,
+				20E00B21ED172BCA79386E10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C142CD8F36DE0E6E0EBAD56C /* Build configuration list for PBXNativeTarget "TimeCollectionWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D0EFC4DFB6FEE32A54838B9 /* Debug */,
+				84198932547EAAC57E7CE9CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EBAD481CF038EBC56293CDF2 /* Build configuration list for PBXNativeTarget "TimeCollectionWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E40F68316683719B1961461C /* Debug */,
+				3D12D4C9EA303741EAD84117 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EF19FA30D0D762411BCAF7B9 /* Build configuration list for PBXProject "TimeCollectionMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E996FFA8F3A8B3283764FAA9 /* Debug */,
+				80C0F944DD2EBEEF489A6EE2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F960E06DDB74380F9511753C /* Build configuration list for PBXNativeTarget "TimeCollectioniOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				257904A220C7A2092B69901B /* Debug */,
+				DFBCEEBC4A9714604F30E45C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1CBE02C83431F53C849D0FF7 /* Project object */;
+}

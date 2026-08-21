@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.pyc
+.DS_Store
+
+# Virtual environments
+.venv
+.env
+
+# Runtime
+logs/
+state.json
+rules.json
+rules_rebuilt.json
+WidgetApp/rules.json
+~/.timecollectionlogger/
+
+# Large model files (exceeds GitHub 100MB limit)
+MindCine_unet_fix/
+
+# Widget build artifacts
+WidgetApp/TimeWidget
+WidgetApp/TimeWidget.app
+
+# Mobile bridge runtime state
+mobile_inbox.json
+mobile_sync_ack.json
+AppleClient/.build/
+AppleClient/DerivedData/
+AppleClient/.tools/
+AppleClient/TimeCollectionMobile.xcodeproj/xcuserdata/
+AppleClient/TimeCollectionMobile.xcodeproj/project.xcworkspace/xcuserdata/
+AppleClient/Config/WatchExtension-Info.plist
