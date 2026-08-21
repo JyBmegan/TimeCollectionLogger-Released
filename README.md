@@ -34,10 +34,16 @@ tracking account, no Notion secret on mobile devices, and no public server.
 
 ## Product Tour
 
+### iPhone
+
 <table>
   <tr>
-    <td width="50%" align="center"><img src="docs/images/demo/iphone-record.png" alt="iPhone manual record screen" width="76%"><br><sub>Timer and past-time entry</sub></td>
-    <td width="50%" align="center"><img src="docs/images/demo/iphone-settings.png" alt="iPhone privacy and sync settings" width="76%"><br><sub>Privacy and iCloud Drive sync</sub></td>
+    <td width="50%" align="center"><strong>Record</strong></td>
+    <td width="50%" align="center"><strong>Privacy and sync</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-record.png" alt="iPhone manual record screen" width="76%"></td>
+    <td width="50%" align="center"><img src="docs/images/demo/iphone-settings.png" alt="iPhone privacy and sync settings" width="76%"></td>
   </tr>
 </table>
 
