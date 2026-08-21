@@ -83,7 +83,7 @@ or credentials.
 ### 2. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/TimeCollectionLogger.git ~/TimeCollectionLogger
+git clone git@github.com:JyBmegan/TimeCollectionLogger-Released.git ~/TimeCollectionLogger
 cd ~/TimeCollectionLogger
 uv sync
 ```
@@ -133,12 +133,14 @@ cleaned timeline to Notion.
 This is the exact setup for your other Mac. Its Apple Account can be different;
 GitHub identity and iCloud Drive sharing are independent of that.
 
-### 1. Make the GitHub repository private
+### 1. Keep personal deployments private
 
-In GitHub, open the repository's **Settings -> General -> Danger Zone -> Change
-repository visibility -> Make private**. Do this before the first push of the
-new version. Use the same GitHub account on both Macs, or invite the second
-GitHub account under **Settings -> Collaborators**.
+This published repository contains generic source code only. If you plan to
+push personal changes, create a separate private repository for your own
+deployment. Never push your real rules, activity history, runtime state, or
+credentials to the public source repository. Use the same GitHub account on
+both Macs, or invite the second GitHub account under **Settings ->
+Collaborators**.
 
 ### 2. Share `TimeLogger` through iCloud Drive
 
@@ -150,7 +152,7 @@ changes**. Accept the invitation on the second Mac. The folder may appear under
 ### 3. Clone the private repository on the second Mac
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/TimeCollectionLogger.git ~/TimeCollectionLogger
+git clone git@github.com:JyBmegan/TimeCollectionLogger-Released.git ~/TimeCollectionLogger
 cd ~/TimeCollectionLogger
 uv sync
 ```
